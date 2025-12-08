@@ -16,11 +16,11 @@
 
 <img src="./assets//Pipeline.png" alt="StyleVideo" style="zoom:50%;" />
 
-- We introduce StyleVideo, a novel one-shot image-guided video style transfer framework based on pretrained diffusion models, achieving the transfer of rich artistic details for the reference style.
+- We introduce StyleVideo, a novel **one-shot image-guided video style transfer framework** based on pretrained diffusion models, achieving the transfer of rich artistic details for the reference style.
 
-- StyleVideo integrates an inversion-based method to learn the mapping from an image to a style-aware embedding, enabling the adoption of reference style. A style loss is further exploited to decouple the content and style.
+- StyleVideo integrates **an inversion-based method** to learn the mapping from an image to a style-aware embedding, enabling the adoption of reference style. A **style loss** is further exploited to decouple the content and style.
 
-- StyleVideo ensures the temporal coherence through the optimization of the frame fusion attention, as well as a frame interpolation to mitigate flickers.
+- StyleVideo ensures the temporal coherence through the optimization of the **frame fusion attention**, as well as a frame interpolation to mitigate flickers.
 
 ## Main Results
 
@@ -42,7 +42,7 @@ Download the [Stable Diffusion 1.5](https://huggingface.co/runwayml/stable-diffu
 
 Download the `flownet.pkl` weights from [RIFE](https://github.com/megvii-research/ECCV2022-RIFE).
 
-Download the [clip-vit-14](https://huggingface.co/openai/clip-vit-large-patch14) and [vgg](https://github.com/naoto0804/pytorch-AdaIN/releases/tag/v0.0.0)
+Download the [clip-vit-14](https://huggingface.co/openai/clip-vit-large-patch14) and [vgg](https://github.com/naoto0804/pytorch-AdaIN/releases/tag/v0.0.0).
 
 Put them in ```./models``` .
 

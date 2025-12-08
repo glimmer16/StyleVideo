@@ -42,7 +42,7 @@ Download the [Stable Diffusion 1.5](https://huggingface.co/runwayml/stable-diffu
 
 Download the `flownet.pkl` weights from [RIFE](https://github.com/megvii-research/ECCV2022-RIFE).
 
-Download the [clip-vit-14](https://huggingface.co/openai/clip-vit-large-patch14).
+Download the [clip-vit-14](https://huggingface.co/openai/clip-vit-large-patch14) and [vgg](https://github.com/naoto0804/pytorch-AdaIN/releases/tag/v0.0.0)
 
 Put them in ```./models``` .
 

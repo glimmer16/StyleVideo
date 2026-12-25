@@ -2,7 +2,7 @@
 
 <h5 align="center"> 
 
-[<img src="https://img.shields.io/badge/arXiv-Paper-red.svg?logo=arxiv">](https://arxiv.org/abs/2509.23760)
+[![Paper](https://img.shields.io/badge/Paper-MIR%202026-blue)](https://doi.org/10.1007/s11633-025-1609-6)
 [![GitHub](https://img.shields.io/badge/GitHub-Code-green?logo=github)](https://github.com/glimmer16/StyleVideo)
 [<img src="https://img.shields.io/badge/License-MIT-B762C1?logo=open-source-initiative&logoColor=white">](/LICENSE)
 
